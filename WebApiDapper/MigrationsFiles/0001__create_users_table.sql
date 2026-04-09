@@ -4,6 +4,7 @@ BEGIN
 		[Id] [int] IDENTITY(1,1) NOT NULL,
 		[Name] [varchar](20) NULL,
 		[Age] [int] NULL,
+		[Sexo] [varchar](20) NULL,
 		PRIMARY KEY CLUSTERED (	[Id] ASC )
 	)
 END

@@ -10,6 +10,7 @@ namespace WebApiDapper.Entities
         public int Id { get; set; }
         public string Name { get; set; }
         public int Age { get; set; }
+        public string Sexo { get; set; }
 
         public UsuarioEntity() { }
 
@@ -17,6 +18,7 @@ namespace WebApiDapper.Entities
         {
             Age = p_Model.Age;
             Name = p_Model.Name;
+            Sexo = p_Model.Sexo;
         }
     }
 }

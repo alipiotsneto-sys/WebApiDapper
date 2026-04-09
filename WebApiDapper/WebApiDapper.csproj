@@ -13,10 +13,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <None Update="MigrationsFiles\0002__create_users_table2.sql">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </None>
-    <None Update="MigrationsFiles\0001__create_users_table.sql">
+    <None Update="MigrationsFiles\*.sql">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
   </ItemGroup>
